@@ -12,6 +12,8 @@ Interactive setup script for Kali Linux to connect to an Android device over ADB
 ## Usage
 
 ```bash
+git clone https://github.com/devin-carlos/kali-frida-setup.git
+cd kali-frida-setup
 chmod +x setup_frida.sh
 ./setup_frida.sh
 ```
